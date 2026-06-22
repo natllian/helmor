@@ -75,7 +75,7 @@ new_sqlite_classes = ["ForgeIdentity"]
 [[d1_databases]]
 binding = "DB"
 database_name = "helmor-team"
-database_id = "8eb39746-fda1-47e3-8006-2dab22175b53"
+database_id = "8f0a374f-d42d-4f08-afef-61a53748ecc7"
 
 # R2 bucket for Sandbox backups (Phase 2b sleep persistence). The Sandbox DO
 # resolves BACKUP_BUCKET as a native R2 binding for localBucket-mode backup/
